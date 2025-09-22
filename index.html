@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Kanban de Tarefas</h1>
+
+  <main class="container">
+
+    <div class="coluna" id="novas-tarefas">
+      <h2>Novas Tarefas (<span class="contador" id="contador-novas">0</span>)</h2>
+      <div class="input-container">
+        <input type="text" id="input-tarefa" placeholder="Digite a tarefa">
+        <button id="btn-adicionar">Adicionar</button>
+      </div>
+      <div class="tarefas" id="tarefas-novas"></div>
+    </div>
+
+    <div class="coluna" id="a-fazer">
+      <h2>A Fazer (<span class="contador" id="contador-afazer">0</span>)</h2>
+      <div class="tarefas" id="tarefas-afazer"></div>
+    </div>
+
+    <div class="coluna" id="andamento">
+      <h2>Andamento (<span class="contador" id="contador-andamento">0</span>)</h2>
+      <div class="tarefas" id="tarefas-andamento"></div>
+    </div>
+
+    <div class="coluna" id="concluidos">
+      <h2>Concluídos (<span class="contador" id="contador-concluidos">0</span>)</h2>
+      <div class="tarefas" id="tarefas-concluidos"></div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
